@@ -1,0 +1,101 @@
+2. Estrutura do relatório
+O relatório deverá ser organizado em três partes principais:
+2.1. Introdução
+Nesta seção, apresente o projeto de forma geral, explicando:
+● Qual é o objetivo do projeto?
+● Qual problema ou necessidade ele busca atender?
+● Qual foi a ideia escolhida para o desenvolvimento?
+● Quais tecnologias e linguagens foram utilizadas (HTML, CSS, JavaScript, PHP, etc.)?
+● Por que o grupo escolheu desenvolver esse projeto?
+
+
+
+Objetivo do projeto: permitir o gerenciamento e consulta de orações de maneira simples, rápida e prática.
+
+Problema ou necessidade ele busca atender: atende a necessidade de recorrer sempre a diversos materiais físicos e virtuais, para a consulta das orações.
+
+Ideia escolhida para o desenvolvimento: desenvolver um site web que permita usuários autenticados e autorizados gerenciar orações, ao possibilitar a: criação, consulta, atualização e exclusão delas. 
+
+Tecnologias e linguagens foram utilizadas (HTML, CSS, JavaScript, PHP, etc.):
+HTML, CSS, JavaScript, PHP e MySQL.
+
+Porque o grupo escolheu desenvolver esse projeto: por ser um tema relevante e importante, além de contribuir com a vida e saúde espiritual.
+
+
+
+----------------------------------------------------------------------------------------
+
+
+
+2.2. Desenvolvimento
+Esta é a parte principal do relatório. Nela, vocês deverão explicar como o projeto foi desenvolvido,
+detalhando os seguintes pontos:
+● Descrição do projeto: apresente as funcionalidades implementadas e explique como elas funcionam.
+● Divisão das atividades: informe quais partes foram desenvolvidas por cada integrante do grupo. É
+importante deixar clara a contribuição individual de cada participante.
+● Dificuldades encontradas: descreva os problemas e obstáculos enfrentados durante o desenvolvimento
+e como o grupo tentou resolvê-los.
+● Aprendizado: explique quais conhecimentos foram adquiridos ou aprimorados durante a realização do
+projeto.
+● Pesquisas e materiais externos: informe se foi necessário buscar conteúdos, tutoriais, vídeos,
+documentações ou exemplos externos. Caso tenha utilizado alguma fonte externa, procure identificá-la
+no relatório.
+● Decisões de desenvolvimento: explique, quando relevante, por que determinadas funcionalidades,
+ferramentas ou soluções foram escolhidas.
+Vocês também podem incluir imagens e capturas de tela do projeto para ilustrar as funcionalidades
+desenvolvidas. Se necessário, podem apresentar pequenos trechos de código para explicar alguma
+implementação importante.
+
+
+
+Descrição do projeto: apresente as funcionalidades implementadas e explique como elas funcionam: 
+
+
+Divisão das atividades: informe quais partes foram desenvolvidas por cada integrante do grupo. É importante deixar clara a contribuição individual de cada participante: Realizado somente por Misael.
+
+
+Dificuldades encontradas: descreva os problemas e obstáculos enfrentados durante o desenvolvimento e como o grupo tentou resolvê-los:
+
+
+Aprendizado: explique quais conhecimentos foram adquiridos ou aprimorados durante a realização do projeto:
+
+
+Pesquisas e materiais externos: informe se foi necessário buscar conteúdos, tutoriais, vídeos, documentações ou exemplos externos. Caso tenha utilizado alguma fonte externa, procure identificá-la no relatório:
+
+
+Decisões de desenvolvimento: explique, quando relevante, por que determinadas funcionalidades, ferramentas ou soluções foram escolhidas: 
+
+
+
+----------------------------------------------------------------------------------------
+
+
+
+2.3. Conclusão
+Na conclusão, façam uma avaliação geral do trabalho, abordando:
+● O projeto atingiu o objetivo inicialmente proposto?
+● O que o grupo considera que foi mais importante durante o desenvolvimento?
+● Quais foram os principais aprendizados?
+● O que poderia ser melhorado ou acrescentado ao projeto em uma versão futura?
+● Como foi a experiência de desenvolver o projeto?
+
+
+
+O projeto atingiu o objetivo inicialmente proposto: Sim.
+
+
+O que o grupo considera que foi mais importante durante o desenvolvimento: 
+
+
+Quais foram os principais aprendizados:
+
+
+O que poderia ser melhorado ou acrescentado ao projeto em uma versão futura:
+
+
+Como foi a experiência de desenvolver o projeto:
+
+
+
+
+
