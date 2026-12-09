@@ -36,10 +36,10 @@ CREATE TABLE intencao(
 */
 
 INSERT INTO user (name, email, password) 
-VALUES ('Admin', 'admin@gmail.com', '$2y$10$/BTOUudhhlXcgkFPoO6TpOaBySpghokWpWXh9ZakkICbIfYHF0tme');
+VALUES ('Admin', 'admin@gmail.com', '$2y$10$nmwvwbzYp/oDnvPWQguZneYHw6chGLU33ULU5V3w.xRQrainB5hH6');
 
 -- INSERT INTO user (name, email, password) 
--- VALUES ('Misael', 'misael@gmail.com', '$2y$10$6fQ5fdR4sPrvMPb3qHUFj.eOND16YnW5wCzsGaKvMrVLRgysQLpg6');
+-- VALUES ('Misael', 'misael@gmail.com', '$2y$10$nmwvwbzYp/oDnvPWQguZneYHw6chGLU33ULU5V3w.xRQrainB5hH6');
 
 -- INSERT INTO user (name, email, password) 
 -- VALUES ('Pedro', 'pedro@gmail.com', '$2y$10$6fQ5fdR4sPrvMPb3qHUFj.eOND16YnW5wCzsGaKvMrVLRgysQLpg6');
