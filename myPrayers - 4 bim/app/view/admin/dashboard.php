@@ -68,7 +68,7 @@
                     <th class="email-li">Ações</th>
                 </tr>
                 <?php foreach ($users as $user): ?>
-                    <tr class="line-table">
+                    <tr class="line-table" id="resultsTable">
                         <td>
                             <?php echo ($user['id_user']); ?> 
                         </td>

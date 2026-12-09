@@ -1,3 +1,17 @@
+document.addEventListener("DOMContentLoaded", function () {
+    let resultsTable = document.querySelector("#resultsTable");
+    let tdsResultsTable = resultsTable.querySelectorAll("td");
+    
+    if ((tdsResultsTable[1].textContent).trim() == "Admin" && (tdsResultsTable[2].textContent).trim() == "admin@gmail.com") {
+        resultsTable.style.cursor = "not-allowed";
+        for (i = 0; i < tdsResultsTable.length; i++) {
+            tdsResultsTable[i].style.opacity = 0.5;
+            tdsResultsTable[i].style.pointerEvents = "none";
+            tdsResultsTable[i].style.userSelect = "none";
+        }
+    }
+});
+
 let logoutBtn = document.getElementById("logoutBtn");
 
 if (logoutBtn) {

@@ -5,7 +5,7 @@ USE myPrayers;
 CREATE TABLE user(
     id_user             INT AUTO_INCREMENT NOT NULL,
     name                VARCHAR(255) NOT NULL,
-    email               VARCHAR(200) NOT NULL,
+    email               VARCHAR(200) UNIQUE NOT NULL,
     password            VARCHAR(200) NOT NULL,
 
     PRIMARY KEY (id_user)
@@ -14,13 +14,16 @@ CREATE TABLE user(
 CREATE TABLE oracao(
     id_oracao           INT AUTO_INCREMENT NOT NULL,
     id_user             INT NOT NULL,
-    title               VARCHAR(150) NOT NULL,
-    body                VARCHAR(255) NOT NULL,
+    title               TEXT NOT NULL,
+    body                TEXT NOT NULL,
     data_create         TIMESTAMP DEFAULT CURRENT_TIMESTAMP,
 
     PRIMARY KEY (id_oracao),
     FOREIGN KEY (id_user) REFERENCES user(id_user)
 );
+
+INSERT INTO user (name, email, password) 
+VALUES ('Admin', 'admin@gmail.com', '$2y$10$nmwvwbzYp/oDnvPWQguZneYHw6chGLU33ULU5V3w.xRQrainB5hH6');
 
 /*
 CREATE TABLE intencao(
@@ -35,8 +38,8 @@ CREATE TABLE intencao(
 );
 */
 
-INSERT INTO user (name, email, password) 
-VALUES ('Admin', 'admin@gmail.com', '$2y$10$nmwvwbzYp/oDnvPWQguZneYHw6chGLU33ULU5V3w.xRQrainB5hH6');
+-- INSERT INTO user (name, email, password) 
+-- VALUES ('Admin', 'admin@gmail.com', '$2y$10$nmwvwbzYp/oDnvPWQguZneYHw6chGLU33ULU5V3w.xRQrainB5hH6');
 
 -- INSERT INTO user (name, email, password) 
 -- VALUES ('Misael', 'misael@gmail.com', '$2y$10$nmwvwbzYp/oDnvPWQguZneYHw6chGLU33ULU5V3w.xRQrainB5hH6');
