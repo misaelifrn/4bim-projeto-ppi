@@ -15,6 +15,8 @@ let formOracao = document.getElementById("formOracao");
 
 let cancelarAddOracao = document.getElementById("cancelarAddOracao");
 
+let errorMessage = document.getElementById("errorMessage");
+
 addOracaoBtn.addEventListener("click", function () {
     bgDark.classList.add("visible");
     formOracao.classList.add("visible");
@@ -24,7 +26,15 @@ cancelarAddOracao.addEventListener("click", function (event) {
     event.preventDefault();
     bgDark.classList.remove("visible");
     formOracao.classList.remove("visible");
+
+    if (errorMessage) {
+        errorMessage.style.display = "none";
+    }
 });
+
+if (errorMessage) {
+    addOracaoBtn.click();
+}
 
 let bgDarkUpdate = document.getElementById("bgDarkUpdate");
 let formOracaoUpdate = document.getElementById("formOracaoUpdate");

@@ -24,6 +24,17 @@
             return false;
         }
 
+        public function emailExists($email) {
+            $sql = "SELECT id_user FROM user WHERE email = ?";
+            $stmt = $this->conn->prepare($sql);
+            $stmt->bind_param("s", $email);
+            $stmt->execute();
+
+            $resultado = $stmt->get_result();
+
+            return $resultado->num_rows > 0;
+        }
+
         // ------------- ADMIN FUNCTION -------------
         public function read() {
             $sql = "SELECT id_user, name, email FROM user ORDER BY id_user ASC";

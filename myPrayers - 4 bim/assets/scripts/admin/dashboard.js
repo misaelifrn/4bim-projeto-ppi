@@ -48,17 +48,25 @@ let date = new Date();
 let bodyAdmin = document.getElementById("bodyAdmin");
 if (bodyAdmin) {
     bodyAdmin.style.backgroundPosition = "center center";
+    // bodyAdmin.style.backgroundImage = "url('/../assets/images/templario/templario&bg&admin&morning.png')";
+    // bodyAdmin.style.backgroundImage = "url('/../assets/images/templario/templario&bg&admin&afternoon.png')";
+    // bodyAdmin.style.backgroundImage = "url('/../assets/images/templario/templario&bg&admin&night.png')";
 
     if (date.getHours() >= 5 && date.getHours() < 16) {
         bodyAdmin.style.backgroundImage = "url('/../assets/images/templario/templario&bg&admin&morning.png')";
-    } else {
+    } else if (date.getHours() > 16 && date.getHours() < 19) {
         bodyAdmin.style.backgroundImage = "url('/../assets/images/templario/templario&bg&admin&afternoon.png')";
+    } else {
+        bodyAdmin.style.backgroundImage = "url('/../assets/images/templario/templario&bg&admin&night.png')";
     }
 
 }
 
+let clock = document.getElementById("clock");
 let clockHour = document.getElementById("clockHour");
 let clockMinutes = document.getElementById("clockMinutes");
+let pointsHour = document.getElementById("pointsHour");
+let pararDePiscarBtn = document.getElementById("pararDePiscar");
 
 function atualizarHorario() {
     let date = new Date();
@@ -68,15 +76,42 @@ function atualizarHorario() {
     // manter os dois digitos
 }
 
+// clockHour.textContent = "17";
+// clockMinutes.textContent = "50";
+
 atualizarHorario();
 
 setInterval(atualizarHorario, 1000);
+
+clock.addEventListener("dblclick", function () {
+    if (clock.classList.contains("full-size")) {
+        clock.classList.remove("full-size");
+    } else {
+        clock.classList.add("full-size");
+    }
+});
+
+let isPiscando = true;
+
+pararDePiscarBtn.addEventListener("click", function () {
+    if (isPiscando) {
+        pointsHour.style.animation = "none";
+        pararDePiscarBtn.textContent = "Piscar";
+        isPiscando = false;
+    } else {
+        pointsHour.style.animation = "relogio 1s steps(1) infinite";
+        pararDePiscarBtn.textContent = "Parar de piscar";
+        isPiscando = true;
+    }
+});
 
 let addUserAdmin = document.getElementById("addUserAdmin");
 let bgDarkAdmin = document.getElementById("bgDarkAdmin");
 let formRegisterAdmin = document.getElementById("formRegisterAdmin");
 
 let noAddUserAdmin = document.getElementById("noAddUserAdmin");
+
+let errorMessageAdmin = document.getElementById("errorMessageAdmin");
 
 addUserAdmin.addEventListener("click", function () {
     bgDarkAdmin.classList.add("visible");
@@ -87,7 +122,15 @@ noAddUserAdmin.addEventListener("click", function (event) {
     event.preventDefault();
     bgDarkAdmin.classList.remove("visible");
     formRegisterAdmin.classList.remove("visible");
+
+    if (errorMessageAdmin) {
+        errorMessageAdmin.style.display = "none";
+    }
 });
+
+if (errorMessageAdmin) {
+    addUserAdmin.click();
+}
 
 let inputAddUserPassword = document.getElementById("inputAddUserPassword");
 let eyeAddUserPassword = document.getElementById("eyeAddUserPassword");
@@ -109,6 +152,17 @@ eyeAddUserPassword.addEventListener("click", function () {
         inputAddUserPassword.type = "password";
     }
 });
+
+// let nomeAdminRegisterUser = document.getElementById("nomeAdminRegisterUser");
+// let emailAdminRegisterUser = document.getElementById("emailAdminRegisterUser");
+// let senhaAdminRegisterUser = document.getElementById("senhaAdminRegisterUser");
+
+// if (nomeAdminRegisterUser.value == "" || emailAdminRegisterUser.value == "" || senhaAdminRegisterUser.value == "") {
+//     alert("Preencha o nome, email e senha!");
+// }
+// formRegisterAdmin.addEventListener("submit", function (event) {
+//     event.preventDefault();
+// });
 
 let formAdminUpdate = document.getElementById("formAdminUpdate");
 

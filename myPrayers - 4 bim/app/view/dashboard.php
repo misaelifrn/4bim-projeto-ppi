@@ -15,6 +15,14 @@
         <br> Bem-vindo as suas orações!
     </h1>
 
+    <?php if(isset($_SESSION['error'])): ?>
+        <p class="error-message" id="errorMessage">
+            <?php echo htmlspecialchars($_SESSION['error']); ?>
+        </p>
+
+        <?php unset($_SESSION['error']); // remove a mensagem de erro da seção ?> 
+    <?php endif; ?>
+
     <button class="add-oracao-btn" id="addOracaoBtn"><img src="/../assets/images/icons/plus.svg" alt="plus.svg"></button>
     <div class="bg-dark" id="bgDark"></div>
     <form action="index.php?action=createOracao" method="POST" class="form-oracao" id="formOracao">

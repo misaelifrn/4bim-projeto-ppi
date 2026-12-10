@@ -49,6 +49,12 @@ audioBtn.addEventListener("click", function () {
     if (audio.paused) {
         clearTimeout(timeoutMessage);
 
+        if (audio.ended) {
+            audio.currentTime = 0;
+            videoBg.currentTime = 0;
+            videoBg.load();
+        }
+
         body.style.backgroundImage = "";
         videoBg.style.display = "block";
         videoBg.play();
@@ -104,8 +110,6 @@ audioBtn.addEventListener("click", function () {
 
 audio.addEventListener("ended", function () {
     imgAudioBtn.src = "/../assets/images/icons/play.svg";
-
-    videoBg.pause();
 })
 
 let audioMessageImg = document.getElementById("audioMessageImg");
@@ -123,4 +127,25 @@ function gerarNumRandom() {
     return Math.floor(Math.random() * 10);
 }
 
-// ---------------- ao mudar de pagina a musica toca -------------------
+let arrowLogin = document.getElementById("arrowLogin");
+let arrowImage = arrowLogin.querySelector("img");
+let formLogin = document.getElementById("formLogin");
+let bgDark = document.getElementById("bgDark");
+
+let isArrowClicked = false;
+
+arrowLogin.addEventListener("click", function () {
+    if (isArrowClicked) {
+        arrowImage.style.rotate = "45deg";
+        arrowLogin.classList.remove("seta-clicada");
+        formLogin.classList.remove("seta-clicada");
+        bgDark.classList.remove("seta-clicada");
+        isArrowClicked = false;
+    } else {
+        arrowImage.style.rotate = "230deg";
+        arrowLogin.classList.add("seta-clicada");
+        formLogin.classList.add("seta-clicada");
+        bgDark.classList.add("seta-clicada");
+        isArrowClicked = true;
+    }
+});

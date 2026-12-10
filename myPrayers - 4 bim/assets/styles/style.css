@@ -103,7 +103,7 @@ body {
     visibility: hidden;
     pointer-events: none;
     position: fixed;
-    top: 20px;
+    top: 25px;
     padding: 5px 20px;
     border-radius: 10px;
     background-color: rgb(0, 0, 0, 0.5);
@@ -182,6 +182,7 @@ body {
     flex-direction: column;
     position: relative;
     box-shadow: 0px 0px 10px rgb(0, 0, 0, 0.6);
+    transition: all 0.5s;
 }
 
 .form-login h1 {
@@ -302,7 +303,7 @@ body {
     animation: pulsar2 1s steps(1) infinite;
 }
 
-.form-login button {
+.form-login .entrar {
     cursor: pointer;
     border: none;
     padding: 10px 30px;
@@ -316,11 +317,11 @@ body {
     transition: none;
 }
 
-.form-login button:hover {
+.form-login .entrar:hover {
     opacity: 0.85;
 }
 
-.form-login button:active {
+.form-login .entrar:active {
     transform: scale(0.9);
     opacity: 0.85;
 }
@@ -332,4 +333,80 @@ footer {
     position: absolute;
     left: 10px;
     bottom: 5px;
+}
+
+.arrow-login {
+    z-index: 5;
+    cursor: pointer;
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    outline: none;
+    border: none;
+    background: none;
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    /* animation: pulsar 1s steps(1) infinite; */
+    width: 100%;
+    /* background-color: blue; */
+}
+
+.arrow-login img {
+    rotate: 45deg;
+    filter: invert(1);
+    height: 30px;
+    width: 30px;
+}
+
+.arrow-login.seta-clicada {
+    height: 45px;
+    right: 0;
+    top: 0;
+    background: auto;
+    background-color: rgb(0, 0, 0, 0.9);
+    justify-content: center;
+}
+
+.form-login.seta-clicada {
+    position: fixed;
+    left: 10px;
+    bottom: 35px;
+    height: 5vh;
+    width: 195px;
+    overflow: hidden;
+}
+
+.bg-dark.seta-clicada {
+    display: none;
+}
+
+/* z-index: 2;
+background-color: rgb(0, 0, 0, 0.3);
+background-image: url('/../assets/images/templario/templario&jesus&cristo&cinza.jpeg');
+background-position: center center;
+background-repeat: no-repeat;
+background-size: cover;
+background-blend-mode: multiply;
+height: 80vh;
+width: 550px;
+border-radius: 5px;
+display: flex;
+justify-content: center;
+align-items: center;
+flex-direction: column;
+position: relative;
+box-shadow: 0px 0px 10px rgb(0, 0, 0, 0.6); */
+
+.titlea {
+    position: fixed;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    top: 260px;
+    color: white;
+    text-shadow: 0px 0px 20px black;
+    font-size: 96px;
+    font-weight: 200;
+    font-family: "Pixelify Sans", system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
 }

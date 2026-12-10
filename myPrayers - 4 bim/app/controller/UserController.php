@@ -81,6 +81,12 @@
                 exit;
             }
 
+            if ($this->userModel->emailExists($email)) {
+                $error = "O email já possui cadastro!";
+                include __DIR__.'/../view/register.php';
+                exit;
+            }
+
             $id_user = $this->userModel->create($name, $email, $password);
 
             if (!$id_user) {
@@ -114,9 +120,14 @@
             $password = $_POST['password'];          
 
             if (empty($name) || empty($email) || empty($password)) {
-                // $error = "Preencha seu nome, email e senha!";
-                // include __DIR__.'/../view/register.php';
-                echo("Preencha seu nome, email e senha!");
+                $_SESSION['errorAdmin'] = "Preencha o nome, email e senha!";
+                header("Location: index.php?action=admin");
+                exit;
+            }
+
+            if ($this->userModel->emailExists($email)) {
+                $_SESSION['errorAdmin'] = "O email já possui cadastro!";
+                header("Location: index.php?action=admin");
                 exit;
             }
 

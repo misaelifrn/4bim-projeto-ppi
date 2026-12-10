@@ -15,26 +15,34 @@
         <br> Bem-vindo ao painel de controle!
     </h1>
 
+    <?php if(isset($_SESSION['errorAdmin'])): ?>
+        <p class="error-message-admin" id="errorMessageAdmin">
+            <?php echo htmlspecialchars($_SESSION['errorAdmin']); ?>
+        </p>
+
+        <?php unset($_SESSION['errorAdmin']); // remove a mensagem de erro da seção ?> 
+    <?php endif; ?>
+
     <button class="add-oracao-btn" id="addUserAdmin"><img src="/../assets/images/icons/plus.svg" alt="plus.svg"></button>
     <div class="bg-dark-admin" id="bgDarkAdmin"></div>
-    <form action="/index.php?action=registerAdmin" method="POST" class="register-admin" id="formRegisterAdmin">
+    <form action="index.php?action=registerAdmin" method="POST" class="register-admin" id="formRegisterAdmin">
         <h1>Cadastrar usuário</h1>
 
         <div class="input-container">
             <div class="input-box">
                 <label>Nome</label>
-                <input type="text" name="nome" placeholder="Insira seu nome... Ex.: João Pedro">
+                <input type="text" name="nome" placeholder="Insira seu nome... Ex.: João Pedro" id="nomeAdminRegisterUser">
             </div>
 
             <div class="input-box">
                 <label>E-mail</label>
-                <input type="email" name="email" placeholder="Insira seu e-mail... Ex.: joao@gmail.com">
+                <input type="email" name="email" placeholder="Insira seu e-mail... Ex.: joao@gmail.com" id="emailAdminRegisterUser">
             </div>
 
             <div class="input-box">
                 <label>Senha</label>
                 <div class="password-box">
-                    <input type="password" name="password" id="inputAddUserPassword" placeholder="Insira sua senha... Ex.: 12aB@.87">
+                    <input type="password" name="password" id="inputAddUserPassword" placeholder="Insira sua senha... Ex.: 12aB@.87" id="senhaAdminRegisterUser">
                     <img src="/../assets/images/icons/eye&visible.svg" alt="eye&visible.svg" class="eye-login" id="eyeAddUserPassword">
                 </div>
             </div>
@@ -149,10 +157,11 @@
         </div>
     </form>
 
-    <div class="clock">
+    <div class="clock" id="clock">
         <p class="clock-hour" id="clockHour"></p>
-        <p class="points-hour">:</p>
+        <p class="points-hour" id="pointsHour">:</p>
         <p class="clock-minutes" id="clockMinutes"></p>
+        <button id="pararDePiscar">Parar de piscar</button>
     </div>
 
     <a href="index.php?action=dashboard" class="btn-admin-to-oracao">

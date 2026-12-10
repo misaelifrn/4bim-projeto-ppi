@@ -7,11 +7,13 @@
     <link rel="stylesheet" href="/../assets/styles/style.css">
 </head>
 <body>
-    <div class="bg-dark"></div>
+    <div class="bg-dark" id="bgDark"></div>
+
+    <!-- <h1 class="titlea">MyPrayers</h1> -->
 
     <audio src="/assets/musics/Golden&Brown&X&Love&Story&-&Elliot&Sutton.mp3" id="audio"></audio> <!-- loop -->
     <button class="audio-btn" id="audioBtn"><img src="/../assets/images/icons/play.svg" alt="play.svg" id="imgAudioBtn"></button>
-    <p class="audio-message" id="audioMessage"><img src="/../assets/images/icons/audio.svg" alt="audio.svg" class="audio-message-img" id="audioMessageImg"> Você está tocando <b>"Golden Brown x Love Story"</b>, de Ellito Sutton.</p>
+    <p class="audio-message" id="audioMessage"><img src="/../assets/images/icons/audio.svg" alt="audio.svg" class="audio-message-img" id="audioMessageImg"> Você está escutando <b>"Golden Brown x Love Story"</b>, de Ellito Sutton.</p>
 
     <video src="/../assets/images/videos/video&background.mp4" muted class="video-bg" id="videoBg"></video>
 
@@ -24,8 +26,13 @@
         </p>
     <?php endif; ?>
 
-    <form action="index.php?action=authenticate" method="POST" class="form-login">
+    <form action="index.php?action=authenticate" method="POST" class="form-login" id="formLogin">
         <h2 class="my-prayers-title-login">MyPrayers</h2>
+
+        <button type="button" class="arrow-login" id="arrowLogin">
+            <img src="/../assets/images/icons/arrow.png" alt="arrow.png">
+        </button>
+
         <h1>LOGIN</h1>
 
         <div class="input-container">
@@ -45,7 +52,7 @@
             <p class="not-cadastro">Não é cadastrado? <a href="/../app/view/register.php" class="a-cadastrar">Cadastrar</a>.</p>
         </div>
 
-        <button type="submit">Entrar</button>
+        <button type="submit" class="entrar">Entrar</button>
     </form>
 
     <footer>4° Bimestre - PPI Project</footer>
