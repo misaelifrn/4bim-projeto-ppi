@@ -40,7 +40,7 @@
             $user = $this->userModel->searchForEmail($email);
 
             // admin
-            if ($user && password_verify($password, $user['password']) && (($user['name'] == "Admin" && $user['email'] == "admin@gmail.com") || $user['email'] == "admin33@gmail.com")) {
+            if ($user && password_verify($password, $user['password']) && (($user['name'] == "Admin" && $user['email'] == "admin@gmail.com"))) {
                 session_regenerate_id(true);
                 
                 $_SESSION['admin'] = true;

@@ -130,21 +130,23 @@ function gerarNumRandom() {
 let arrowLogin = document.getElementById("arrowLogin");
 let arrowImage = arrowLogin.querySelector("img");
 let formLogin = document.getElementById("formLogin");
+let formRegister = document.getElementById("formRegister");
 let bgDark = document.getElementById("bgDark");
 
+let formAtual = formLogin || formRegister;
 let isArrowClicked = false;
 
 arrowLogin.addEventListener("click", function () {
     if (isArrowClicked) {
         arrowImage.style.rotate = "45deg";
         arrowLogin.classList.remove("seta-clicada");
-        formLogin.classList.remove("seta-clicada");
+        formAtual.classList.remove("seta-clicada");
         bgDark.classList.remove("seta-clicada");
         isArrowClicked = false;
     } else {
         arrowImage.style.rotate = "230deg";
         arrowLogin.classList.add("seta-clicada");
-        formLogin.classList.add("seta-clicada");
+        formAtual.classList.add("seta-clicada");
         bgDark.classList.add("seta-clicada");
         isArrowClicked = true;
     }

@@ -24,7 +24,7 @@
         </p>
     <?php endif; ?>
 
-    <form action="/index.php?action=register" method="POST" class="form-login" id="formLogin">
+    <form action="/index.php?action=register" method="POST" class="form-login" id="formRegister">
         <h2 class="my-prayers-title-login">MyPrayers</h2>
 
         <button type="button" class="arrow-login" id="arrowLogin">
